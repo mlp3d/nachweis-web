@@ -1,0 +1,201 @@
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("fonts/SourceSerif4-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #F6F3EC;
+  --surface: #EDE8DE;
+  --text: #1B1F1D;
+  --text-secondary: #4A524E;
+  --accent: #1F5A4D;
+  --border: rgba(27, 31, 29, 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121715;
+    --surface: #1B2220;
+    --text: #E9ECE8;
+    --text-secondary: #A9B2AD;
+    --accent: #6FB8A3;
+    --border: rgba(233, 236, 232, 0.14);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+header.top {
+  margin-bottom: 1.75rem;
+}
+
+header.top a {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+h1, h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  line-height: 1.2;
+  hyphens: auto;
+}
+
+h1 {
+  font-size: 2.25rem;
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 2rem 0 0.5rem;
+}
+
+p, li {
+  margin: 0 0 0.9rem;
+}
+
+ul {
+  padding-left: 1.35rem;
+}
+
+strong {
+  font-weight: 600;
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.stand,
+.leise {
+  color: var(--text-secondary);
+}
+
+.stand {
+  font-size: 0.9rem;
+}
+
+.punkte {
+  list-style: none;
+  padding: 0;
+  margin: 1.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.punkte li {
+  margin: 0;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.punkte strong {
+  display: block;
+}
+
+.punkte span {
+  color: var(--text-secondary);
+}
+
+.bilder {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.bilder picture {
+  flex: 1 1 10rem;
+  max-width: 15rem;
+}
+
+.bilder img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+}
+
+.preis {
+  margin-top: 1.5rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-bottom: 0.9rem;
+}
+
+@media (min-width: 48rem) {
+  .wrap {
+    padding-top: 3.5rem;
+  }
+
+  h1 {
+    font-size: 2.75rem;
+  }
+}
